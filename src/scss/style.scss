@@ -1,0 +1,50 @@
+$primary: rgb(144, 209, 144);
+
+.zeroPosition div {
+    height: 202px;
+    display: flex;
+    align-items: center;
+}
+
+.oneTwelve1fr {
+    width: 181px;
+}
+
+.oneTwelve2fr {
+    width: 207px;
+}
+
+.oneTwelve3fr {
+    width: 207px;
+}
+
+.one-eighteen {
+    width: 90px;
+}
+
+.pair {
+    width: 91px;
+}
+
+.vermell {
+    background-color: red;
+    width: 103px;
+}
+
+.black {
+    background-color: black;
+    width: 103px;
+}
+
+.dispair, .nineteen-thirtysix {
+    width: 104px;
+
+}
+
+
+.vertical-text {
+  writing-mode: vertical-rl;
+  height: auto;
+}
+
+@import "bootstrap/scss/bootstrap";
