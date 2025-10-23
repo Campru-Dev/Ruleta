@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/scss/style.scss" />
+    <title>Ruleta $$$-</title>
+  </head>
+  <body>
+    <div class="roulette-container d-flex">
+      <div class="zeroPosition">
+        <div class="border border-dark p-3 cell" data-name= "0">0</div>
+      </div>
+
+      <div class="NumbersPosition">
+        <div id="first-column" class="d-flex">
+          <div
+            class="border border-dark p-3 cell"
+            data-name="3"
+          >
+            3
+          </div>
+          <div class="border border-dark p-3 cell" data-name="6">6</div>
+          <div class="border border-dark p-3 cell" data-name="9">9</div>
+          <div class="border border-dark p-3 cell" data-name="12">12</div>
+          <div class="border border-dark p-3 cell" data-name="15">15</div>
+          <div class="border border-dark p-3 cell" data-name="18">18</div>
+          <div class="border border-dark p-3 cell" data-name="21">21</div>
+          <div class="border border-dark p-3 cell" data-name="24">24</div>
+          <div class="border border-dark p-3 cell" data-name="27">27</div>
+          <div class="border border-dark p-3 cell" data-name="30">30</div>
+          <div class="border border-dark p-3 cell" data-name="33">33</div>
+          <div class="border border-dark p-3 cell" data-name="36">36</div>
+          <div
+            class="vertical-text border border-dark p-3 bg-primary"
+            data-name="col1"
+          >
+            2 a 1
+          </div>
+        </div>
+
+        <div id="second-column" class="d-flex">
+          <div class="border border-dark p-3 cell" data-name="2">2</div>
+          <div class="border border-dark p-3 cell" data-name="5">5</div>
+          <div class="border border-dark p-3 cell" data-name="8">8</div>
+          <div class="border border-dark p-3 cell" data-name="11">11</div>
+          <div class="border border-dark p-3 cell" data-name="14">14</div>
+          <div class="border border-dark p-3 cell" data-name="17">17</div>
+          <div class="border border-dark p-3 cell" data-name="20">20</div>
+          <div class="border border-dark p-3 cell" data-name="23">23</div>
+          <div class="border border-dark p-3 cell" data-name="26">26</div>
+          <div class="border border-dark p-3 cell" data-name="29">29</div>
+          <div class="border border-dark p-3 cell" data-name="32">32</div>
+          <div class="border border-dark p-3 cell" data-name="35">35</div>
+          <div
+            class="vertical-text border border-dark p-3 bg-primary"
+            data-name="col2"
+          >
+            2 a 1
+          </div>
+        </div>
+
+        <div id="third_column" class="d-flex">
+          <div class="border border-dark p-3 cell" data-name="1">1</div>
+          <div class="border border-dark p-3 cell" data-name="4">4</div>
+          <div class="border border-dark p-3 cell" data-name="7">7</div>
+          <div class="border border-dark p-3 cell" data-name="10">10</div>
+          <div class="border border-dark p-3 cell" data-name="13">13</div>
+          <div class="border border-dark p-3 cell" data-name="16">16</div>
+          <div class="border border-dark p-3 cell" data-name="19">19</div>
+          <div class="border border-dark p-3 cell" data-name="22">22</div>
+          <div class="border border-dark p-3 cell" data-name="25">25</div>
+          <div class="border border-dark p-3 cell" data-name="28">28</div>
+          <div class="border border-dark p-3 cell" data-name="31">31</div>
+          <div class="border border-dark p-3 cell" data-name="34">34</div>
+          <div
+            class="vertical-text border border-dark p-3 bg-primary"
+            data-name="col3"
+          >
+            2 a 1
+          </div>
+        </div>
+
+        <div class="d-flex text-center">
+          <div
+            class="border border-dark p-2 oneTwelve1fr bg-primary"
+            data-name="row1-12"
+          >
+            1-12
+          </div>
+          <div
+            class="border border-dark p-2 oneTwelve2fr bg-primary"
+            data-name="row13-24"
+          >
+            13-24
+          </div>
+          <div
+            class="border border-dark p-2 oneTwelve3fr bg-primary"
+            data-name="row25-36"
+          >
+            25-36
+          </div>
+        </div>
+
+        <div class="d-flex">
+          <div
+            class="border border-dark p-2 one-eighteen bg-primary"
+            data-name="firstHalf"
+          >
+            1-18
+          </div>
+          <div
+            class="border border-dark p-2 pair bg-primary"
+            data-name="even"
+          >
+            Even
+          </div>
+          <div
+            class="border border-dark p-2 vermell"
+            data-name="red"
+          ></div>
+          <div
+            class="border border-dark p-2 black"
+            data-name="black"
+          ></div>
+          <div
+            class="border border-dark p-2 dispair bg-primary"
+            data-name="odd"
+          >
+            Odd
+          </div>
+          <div
+            class="border border-dark p-2 nineteen-thirtysix bg-primary"
+            data-name="second-half"
+          >
+            19-36
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button onclick="rollingTheRoulette()">
+      Roll
+    </button>
+
+    <script src="./src/script/script.js"></script>
+  </body>
+</html>
