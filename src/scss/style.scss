@@ -36,15 +36,57 @@ $primary: rgb(144, 209, 144);
     width: 103px;
 }
 
-.dispair, .nineteen-thirtysix {
+.dispair,
+.nineteen-thirtysix {
     width: 104px;
 
 }
 
+.slot-10 {
+    background-image: url('/public/assets/img/chip_10.png');
+    background-size: 50px;
+    background-repeat: no-repeat;
+}
+
+.slot-25 {
+    background-image: url('/public/assets/img/chip_25.png');
+    background-size: 50px;
+    background-repeat: no-repeat;
+}
+
+.slot-50 {
+    background-image: url('/public/assets/img/chip_50.png');
+    background-size: 50px;
+    background-repeat: no-repeat;
+}
+
+.slot-100 {
+    background-image: url('/public/assets/img/chip_100.png');
+    background-size: 50px;
+    background-repeat: no-repeat;
+}
+
+.slot-500 {
+    background-image: url('/public/assets/img/chip_500.png');
+    background-size: 50px;
+    background-repeat: no-repeat;
+}
+
+.slot-1000 {
+    background-image: url('/public/assets/img/chip_1000.png');
+    background-size: 50px;
+    background-repeat: no-repeat;
+}
+
+
+.chip {
+    width: 100px;
+    height: 100px;
+}
 
 .vertical-text {
-  writing-mode: vertical-rl;
-  height: auto;
+    writing-mode: vertical-rl;
+    height: auto;
 }
 
 @import "bootstrap/scss/bootstrap";
