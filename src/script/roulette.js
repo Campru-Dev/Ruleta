@@ -108,12 +108,17 @@ function drawRouletteWheel() {
             ctx.rotate(angle + arc / 2 + Math.PI / 2);
             var text = options[i];
 
-            
-
             ctx.fillText(text, -ctx.measureText(text).width / 2, 0);
             ctx.restore();
         }
 
+        ctx.fillStyle = "white";
+        ctx.beginPath();
+        ctx.arc(250, 250 - outsideRadius +25, 8, 0, 2 * Math.PI); // bola blanca de radio 8
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = "black"; // opcional: borde negro
+        ctx.stroke();
 
         ctx.fillStyle = "black";
         ctx.beginPath();
@@ -125,7 +130,8 @@ function drawRouletteWheel() {
         ctx.lineTo(250 - 9, 250 - (outsideRadius - 5));
         ctx.lineTo(250 - 4, 250 - (outsideRadius - 5));
         ctx.lineTo(250 - 4, 250 - (outsideRadius + 5));
-        ctx.fill();
+        //ctx.fill();
+
     }
 }
 
